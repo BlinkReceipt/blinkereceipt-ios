@@ -14,7 +14,7 @@
 		</data>
 		<key>ios-arm64/BlinkEReceipt.framework/BlinkEReceipt</key>
 		<data>
-		bIKWRNm06CuWzL8vDb4y74x8yTM=
+		T7KZp6IeCONH9rrQbJJw5QVD4Vo=
 		</data>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BRAccountLinkingConfiguration.h</key>
 		<data>
@@ -38,11 +38,11 @@
 		</data>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BREReceiptManager.h</key>
 		<data>
-		s7jyA1u4Aishk6Wb0djhvIFg0dw=
+		ZR7Dmh2k9j8uPRaSyPoMRNobuQ0=
 		</data>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BREmailAccount.h</key>
 		<data>
-		74Qjjld2ATi+ARA4Y/rzfdDcOus=
+		tv44XMN3IQYMGRpdQXi2IkFqiP4=
 		</data>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BRIMAPAccount.h</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>ios-arm64/BlinkEReceipt.framework/Info.plist</key>
 		<data>
-		w5Ra+HTmueCrMyWic2zE83AUYlY=
+		CQLFgtGoa8Wzb/rjMfmE+5ZtzkY=
 		</data>
 		<key>ios-arm64/BlinkEReceipt.framework/Modules/module.modulemap</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/BlinkEReceipt</key>
 		<data>
-		nH6uU1KJu6y1SRsghIatpkiKAPI=
+		0wpc8FrAsrwalI8gmNlDZNIum48=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BRAccountLinkingConfiguration.h</key>
 		<data>
@@ -106,11 +106,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BREReceiptManager.h</key>
 		<data>
-		s7jyA1u4Aishk6Wb0djhvIFg0dw=
+		ZR7Dmh2k9j8uPRaSyPoMRNobuQ0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BREmailAccount.h</key>
 		<data>
-		74Qjjld2ATi+ARA4Y/rzfdDcOus=
+		tv44XMN3IQYMGRpdQXi2IkFqiP4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BRIMAPAccount.h</key>
 		<data>
@@ -122,7 +122,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Info.plist</key>
 		<data>
-		pnVI07XL0l5Z1bIQ0YwSDIUUfJg=
+		rv+kTuo6AYt76XBMVbY3KxFDmfU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Modules/module.modulemap</key>
 		<data>
@@ -134,7 +134,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/_CodeSignature/CodeResources</key>
 		<data>
-		j0fr1elaCWON2cUGWDAh+cSqWxU=
+		XHVX9sMGDyCjc0mflUT6MAl87+k=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/amazon-scrape.alp</key>
 		<data>
@@ -149,6 +149,10 @@
 	<dict>
 		<key>ios-arm64/BlinkEReceipt.framework/13343.alp</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			d9ALxk4U7I4jGkrOeD8rzhcww1c=
+			</data>
 			<key>hash2</key>
 			<data>
 			SVZk/Lk9WRWktNZ0R5eB/dj5JptY2uMG787nDDEiHZQ=
@@ -156,6 +160,10 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/14663.alp</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			sYD0xwyxk8lXQTeFq2yUzZZ2djw=
+			</data>
 			<key>hash2</key>
 			<data>
 			x7GkNkwbs5rw+ZHDlvoHZ0JjcUu8UDC2PvZkGQGuidk=
@@ -163,13 +171,21 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/BlinkEReceipt</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			T7KZp6IeCONH9rrQbJJw5QVD4Vo=
+			</data>
 			<key>hash2</key>
 			<data>
-			aw1fVpJT1E+i5Gp8yWTokJk8lleAY4yHL5EeJKkKxWg=
+			x76cuvLSvBxoMj8VWHeuGzr/32//IgNOgHfpLz6ywBM=
 			</data>
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BRAccountLinkingConfiguration.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			jofQuvpUGVtkhPyDsQhIpKv80bM=
+			</data>
 			<key>hash2</key>
 			<data>
 			/F7jUzIOjGSJvnk+wPdFRKz1liV49eQy0WvgTOS0qB0=
@@ -177,6 +193,10 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BRAccountLinkingConnection.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			dl9y7lBDdmY2kCMi6zJ13ctg1oo=
+			</data>
 			<key>hash2</key>
 			<data>
 			aqt/WTvdGjvQeoXBF/u+KhNhsiXcj8PLwIxbN5hp0dA=
@@ -184,6 +204,10 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BRAccountLinkingConnectionIdentifier.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/aTUiEuFsjCEAD6ToqoReSEuSN8=
+			</data>
 			<key>hash2</key>
 			<data>
 			5lRng6Rjr1m1Bswn3nwDje9vaCkiuyn8TlNH8BJW7SU=
@@ -191,6 +215,10 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BRAccountLinkingManager.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			4leT+41lj6S43+CbNyBWyEeKbsw=
+			</data>
 			<key>hash2</key>
 			<data>
 			H2zhd7aaSpU5OVxbW2uSEAG4OCyZPO+e691kvOiA5CA=
@@ -198,6 +226,10 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BRDigitalManager.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xIPtwo8mYQCAuaKNxMEZykTixik=
+			</data>
 			<key>hash2</key>
 			<data>
 			TDevWFSOCbIGrriI93Sr8T/MZ3F/hC3ywWJguH/qoB0=
@@ -205,20 +237,32 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BREReceiptManager.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ZR7Dmh2k9j8uPRaSyPoMRNobuQ0=
+			</data>
 			<key>hash2</key>
 			<data>
-			of/Dq/L/vUrslp30VIViMLkcLr4+HJopdV4SEYhpmZ0=
+			nzyAw+lq1g8OWidpQSqI6jcGE5xLjZx5fzRcxDfukbA=
 			</data>
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BREmailAccount.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			tv44XMN3IQYMGRpdQXi2IkFqiP4=
+			</data>
 			<key>hash2</key>
 			<data>
-			A+7jA66J1jJbjNJfZwCVsgAE7E0KDN6AP/8Twq4Ky08=
+			mJ78h6FvNgKvuVHwL7xNIVVZNupRUksWr7T1v3ZFhSQ=
 			</data>
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BRIMAPAccount.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			uVVcxYtVeGaeeJqXthqr1D+RxlM=
+			</data>
 			<key>hash2</key>
 			<data>
 			r5e4WCNY2iUbTBlZ9dHhAsa4KOPQun59Gb5mtsrsEcs=
@@ -226,6 +270,10 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/Headers/BlinkEReceipt.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			EOmv+BOJzf14LZX1l4X+Qe/iAlU=
+			</data>
 			<key>hash2</key>
 			<data>
 			GDSApg/GDJQf5oYNMgknIAu+0qb0P+VRKMyVv5ma+k4=
@@ -233,13 +281,21 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			CQLFgtGoa8Wzb/rjMfmE+5ZtzkY=
+			</data>
 			<key>hash2</key>
 			<data>
-			i52Xsek162VPiuSX9vJuRMueMhBgLaROVaaKciABOA0=
+			rIcq19tXuZ8ZNHmfxn2++vhEgCrhNP6nAq0+jhoV8vc=
 			</data>
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/Modules/module.modulemap</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			cW8RrrRSTVKuz8IsiPteK9C77/s=
+			</data>
 			<key>hash2</key>
 			<data>
 			W6eMKUoTgkg/mGIbMHGBQours/rAMeIB8gQ/j1wH63A=
@@ -247,6 +303,10 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			frYtrwqUQevTI5XEHTU+R2QDRHI=
+			</data>
 			<key>hash2</key>
 			<data>
 			Q63hQ/oCWFW7a/aLBAtmBHHBSUK1SuYdfM/qXD0UU2Y=
@@ -254,6 +314,10 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/amazon-scrape.alp</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			tm0jU7Dx8dfNWh5nXZqz5Q25K3M=
+			</data>
 			<key>hash2</key>
 			<data>
 			pETzt4Yab/ariBOQq4sONgx5+6knLik0HRIfWP1P/F4=
@@ -261,6 +325,10 @@
 		</dict>
 		<key>ios-arm64/BlinkEReceipt.framework/gmail-imap.alp</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			S/Ou3Ayj8L2OIeYqTUYOBk3Ves0=
+			</data>
 			<key>hash2</key>
 			<data>
 			mj5KX22rB1yPrZv1hQMJUpr0x3gHjGyOGWZpNFgKqO0=
@@ -268,6 +336,10 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/13343.alp</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			d9ALxk4U7I4jGkrOeD8rzhcww1c=
+			</data>
 			<key>hash2</key>
 			<data>
 			SVZk/Lk9WRWktNZ0R5eB/dj5JptY2uMG787nDDEiHZQ=
@@ -275,6 +347,10 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/14663.alp</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			sYD0xwyxk8lXQTeFq2yUzZZ2djw=
+			</data>
 			<key>hash2</key>
 			<data>
 			x7GkNkwbs5rw+ZHDlvoHZ0JjcUu8UDC2PvZkGQGuidk=
@@ -282,13 +358,21 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/BlinkEReceipt</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			0wpc8FrAsrwalI8gmNlDZNIum48=
+			</data>
 			<key>hash2</key>
 			<data>
-			9jSQzd2umC/npbaT78euLzL+XPUFL+yktEf3V2rYT/8=
+			RuYljXNjcZGoC2FcBEz7V0042xySgGIFSpRv1RldwxQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BRAccountLinkingConfiguration.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			jofQuvpUGVtkhPyDsQhIpKv80bM=
+			</data>
 			<key>hash2</key>
 			<data>
 			/F7jUzIOjGSJvnk+wPdFRKz1liV49eQy0WvgTOS0qB0=
@@ -296,6 +380,10 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BRAccountLinkingConnection.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			dl9y7lBDdmY2kCMi6zJ13ctg1oo=
+			</data>
 			<key>hash2</key>
 			<data>
 			aqt/WTvdGjvQeoXBF/u+KhNhsiXcj8PLwIxbN5hp0dA=
@@ -303,6 +391,10 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BRAccountLinkingConnectionIdentifier.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/aTUiEuFsjCEAD6ToqoReSEuSN8=
+			</data>
 			<key>hash2</key>
 			<data>
 			5lRng6Rjr1m1Bswn3nwDje9vaCkiuyn8TlNH8BJW7SU=
@@ -310,6 +402,10 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BRAccountLinkingManager.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			4leT+41lj6S43+CbNyBWyEeKbsw=
+			</data>
 			<key>hash2</key>
 			<data>
 			H2zhd7aaSpU5OVxbW2uSEAG4OCyZPO+e691kvOiA5CA=
@@ -317,6 +413,10 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BRDigitalManager.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			xIPtwo8mYQCAuaKNxMEZykTixik=
+			</data>
 			<key>hash2</key>
 			<data>
 			TDevWFSOCbIGrriI93Sr8T/MZ3F/hC3ywWJguH/qoB0=
@@ -324,20 +424,32 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BREReceiptManager.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ZR7Dmh2k9j8uPRaSyPoMRNobuQ0=
+			</data>
 			<key>hash2</key>
 			<data>
-			of/Dq/L/vUrslp30VIViMLkcLr4+HJopdV4SEYhpmZ0=
+			nzyAw+lq1g8OWidpQSqI6jcGE5xLjZx5fzRcxDfukbA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BREmailAccount.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			tv44XMN3IQYMGRpdQXi2IkFqiP4=
+			</data>
 			<key>hash2</key>
 			<data>
-			A+7jA66J1jJbjNJfZwCVsgAE7E0KDN6AP/8Twq4Ky08=
+			mJ78h6FvNgKvuVHwL7xNIVVZNupRUksWr7T1v3ZFhSQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BRIMAPAccount.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			uVVcxYtVeGaeeJqXthqr1D+RxlM=
+			</data>
 			<key>hash2</key>
 			<data>
 			r5e4WCNY2iUbTBlZ9dHhAsa4KOPQun59Gb5mtsrsEcs=
@@ -345,6 +457,10 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Headers/BlinkEReceipt.h</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			EOmv+BOJzf14LZX1l4X+Qe/iAlU=
+			</data>
 			<key>hash2</key>
 			<data>
 			GDSApg/GDJQf5oYNMgknIAu+0qb0P+VRKMyVv5ma+k4=
@@ -352,13 +468,21 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Info.plist</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			rv+kTuo6AYt76XBMVbY3KxFDmfU=
+			</data>
 			<key>hash2</key>
 			<data>
-			Im0q79lchgKZf45qGiaxeb1+b1Z32d8/VomxXUX1pJg=
+			cQy4L3b/CXy+Prkf1+TwDpECVDzPtuOwPahUMLxtclQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/Modules/module.modulemap</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			cW8RrrRSTVKuz8IsiPteK9C77/s=
+			</data>
 			<key>hash2</key>
 			<data>
 			W6eMKUoTgkg/mGIbMHGBQours/rAMeIB8gQ/j1wH63A=
@@ -366,6 +490,10 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			frYtrwqUQevTI5XEHTU+R2QDRHI=
+			</data>
 			<key>hash2</key>
 			<data>
 			Q63hQ/oCWFW7a/aLBAtmBHHBSUK1SuYdfM/qXD0UU2Y=
@@ -373,13 +501,21 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/_CodeSignature/CodeResources</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			XHVX9sMGDyCjc0mflUT6MAl87+k=
+			</data>
 			<key>hash2</key>
 			<data>
-			ZbWb1KCKi9GvpOxy48d1lH3vI7NQyaUWLifUM2Qj42Y=
+			XFH8UK9x4AzchY+5HTc2F5lXBhWUnxQR35mBLNjZOMI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/amazon-scrape.alp</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			tm0jU7Dx8dfNWh5nXZqz5Q25K3M=
+			</data>
 			<key>hash2</key>
 			<data>
 			pETzt4Yab/ariBOQq4sONgx5+6knLik0HRIfWP1P/F4=
@@ -387,6 +523,10 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkEReceipt.framework/gmail-imap.alp</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			S/Ou3Ayj8L2OIeYqTUYOBk3Ves0=
+			</data>
 			<key>hash2</key>
 			<data>
 			mj5KX22rB1yPrZv1hQMJUpr0x3gHjGyOGWZpNFgKqO0=

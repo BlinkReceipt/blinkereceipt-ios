@@ -96,10 +96,9 @@ typedef NS_ENUM(NSUInteger, BREReceiptRemoteError) {
 ///------------------
 
 /**
- *  In order to authenticate Gmail accounts, you must enable the Gmail API in your Google API Console and obtain a Client ID for your app's bundle.
- *  When you have done so, input the Client ID here before attempting to begin the OAuth process for Gmail
+ *  Deprecated and ignored. Gmail OAuth is no longer supported; link Gmail accounts via IMAP with `BREReceiptProviderGmailIMAP`
  */
-@property (nonatomic, strong) NSString *googleClientId;
+@property (nonatomic, strong) NSString *googleClientId __attribute__((deprecated("Gmail OAuth is no longer supported; this value is ignored")));
 
 /**
  *  In order to authenticate Outlook accounts, you must register your app at the Azure Portal (https://portal.azure.com/) and add a new App Registration. This will generate an Application (client) ID
@@ -238,7 +237,9 @@ typedef NS_ENUM(NSUInteger, BREReceiptRemoteError) {
 - (NSArray<BREmailAccount*>*)getLinkedAccounts;
 
 /**
- *  Begins the OAuth process for the given provider (currently only Gmail and Outlook supported). If the completion is called with no error, you may then invoke `-[BREReceiptManager getEReceiptsWithCompletion:]`
+ *  Begins the OAuth process for the given provider (currently only Outlook supported). If the completion is called with no error, you may then invoke `-[BREReceiptManager getEReceiptsWithCompletion:]`
+ *
+ *  Gmail OAuth is no longer supported: passing `BREReceiptProviderGmail` invokes the completion immediately with an error whose domain is "Gmail OAuth is no longer supported; use BREReceiptProviderGmailIMAP" (code 0) and presents no UI. Link Gmail accounts via IMAP instead.
  *
  *  @param provider         The provider you would like to authenticate against
  *  @param viewController   The view controller from which to present the OAuth modal

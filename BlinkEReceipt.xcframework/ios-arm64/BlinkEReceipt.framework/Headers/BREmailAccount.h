@@ -13,7 +13,8 @@ NS_ASSUME_NONNULL_BEGIN
 ///
 typedef NS_ENUM(NSUInteger, BREReceiptProvider) {
     BREReceiptProviderNone = 0,
-    BREReceiptProviderGmail,
+    /// Deprecated: Gmail OAuth is no longer supported. Use `BREReceiptProviderGmailIMAP`
+    BREReceiptProviderGmail __attribute__((deprecated("Gmail OAuth is no longer supported; use BREReceiptProviderGmailIMAP"))),
     BREReceiptProviderOutlook,
     BREReceiptProviderYahoo,
     BREReceiptProviderAOL,

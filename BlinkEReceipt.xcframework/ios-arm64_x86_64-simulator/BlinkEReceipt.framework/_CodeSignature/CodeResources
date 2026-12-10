@@ -34,11 +34,11 @@
 		</data>
 		<key>Headers/BREReceiptManager.h</key>
 		<data>
-		0Dn0cb12hvgCLcxCkblLgoNugC4=
+		TMhVm5idjzGP5ZNZffIr4A6rHUI=
 		</data>
 		<key>Headers/BREmailAccount.h</key>
 		<data>
-		74Qjjld2ATi+ARA4Y/rzfdDcOus=
+		tv44XMN3IQYMGRpdQXi2IkFqiP4=
 		</data>
 		<key>Headers/BRIMAPAccount.h</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		pnVI07XL0l5Z1bIQ0YwSDIUUfJg=
+		rv+kTuo6AYt76XBMVbY3KxFDmfU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -124,14 +124,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UE33wO/T831zDILMu55mMfwktb/0mtCi4cOwMtj4xaI=
+			kWgzfcG4NPvvYJvyq30vTTPOTuCAjUTxzULP5eUQNCE=
 			</data>
 		</dict>
 		<key>Headers/BREmailAccount.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			A+7jA66J1jJbjNJfZwCVsgAE7E0KDN6AP/8Twq4Ky08=
+			mJ78h6FvNgKvuVHwL7xNIVVZNupRUksWr7T1v3ZFhSQ=
 			</data>
 		</dict>
 		<key>Headers/BRIMAPAccount.h</key>
