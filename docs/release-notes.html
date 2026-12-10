@@ -37,7 +37,7 @@
       </p>
       <p class="header-col header-col--primary">
         <a class="header-link" href="index.html">
-          BlinkEReceipt extension SDK 2.62.0 Docs
+          BlinkEReceipt extension SDK 2.63.0 Docs
         </a>
         
       </p>
@@ -212,6 +212,21 @@
   }
 </style>
 <h1 id='release-notes' class='heading'>Release Notes</h1>
+<h2 id='december-10-2026' class='heading'>December 10, 2026</h2>
+
+<div class="note">
+  <div class="note-type">
+    <span class="changed">CHANGED</span>
+  </div>
+  <div class="note-content">
+    <p><div class="bullet"></div> Gmail OAuth provider removed; Gmail via IMAP (<strong>BREReceiptProviderGmailIMAP</strong>) is unchanged.</p>
+    <p><div class="bullet"></div> Dependencies on <strong>GoogleSignIn</strong>, <strong>GoogleAPIClientForREST/Gmail</strong>, <strong>GTMAppAuth</strong> and <strong>AppAuth</strong> removed. Host apps can now use any GoogleSignIn version alongside BlinkEReceipt.</p>
+    <p><div class="bullet"></div> BlinkReceipt dependency raised to <strong>1.77.1</strong>.</p>
+    <p><div class="bullet"></div> <strong>BREReceiptProviderGmail</strong> is deprecated. <strong>beginOAuthForProvider:withViewController:andCompletion:</strong> called with it completes immediately with an error and presents no UI; remote scrape by email with it fails with <strong>BREReceiptRemoteErrorInvalidProvider</strong>, and <strong>openURL:options:provider:</strong> returns <strong>NO</strong>.</p>
+    <p><div class="bullet"></div> <strong>BREReceiptManager.googleClientId</strong> is deprecated and ignored.</p>
+    <p><div class="bullet"></div> Gmail accounts previously linked via OAuth stay linked. Fetching e-receipts or starting a remote scrape for one reports an error for that account and continues with the other linked accounts. Remove them with <strong>signOutFromAccount:withCompletion:</strong> or <strong>signOutWithCompletion:</strong>.</p>
+  </div>
+</div>
 <h2 id='october-22-2026' class='heading'>October 22, 2026</h2>
 
 <div class="note">
@@ -580,7 +595,7 @@
       </article>
     </div>
     <section class="footer">
-      <p>&copy; 2026 <a class="link" href="https://www.blinkreceipt.com" target="_blank" rel="external noopener">BlinkReceipt LLC</a>. All rights reserved. (Last updated: 2026-10-22)</p>
+      <p>&copy; 2026 <a class="link" href="https://www.blinkreceipt.com" target="_blank" rel="external noopener">BlinkReceipt LLC</a>. All rights reserved. (Last updated: 2026-12-10)</p>
       
     </section>
   </body>
